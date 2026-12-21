@@ -1,0 +1,3 @@
+Aphrodite Premium downloads the official Intel GameTechDev PresentMon release at build time.
+PresentMon source and licensing information: https://github.com/GameTechDev/PresentMon
+Review the upstream license and redistribution terms before distributing builds that bundle PresentMon.
